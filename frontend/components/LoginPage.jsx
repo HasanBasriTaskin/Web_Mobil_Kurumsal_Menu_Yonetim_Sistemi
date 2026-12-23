@@ -435,7 +435,7 @@ export default function LoginPage() {
           </div>
 
           {/* Test Bilgileri (Geliştirme için) */}
-          <div className="mt-6 p-4 bg-gray-100 rounded-lg text-xs text-gray-600">
+          <div data-nosnippet className="mt-6 p-4 bg-gray-100 rounded-lg text-xs text-gray-600">
             <p className="font-semibold mb-2">Test Kullanıcıları:</p>
             <p>Admin: admin@taskinnovation.com / Taskinnovation1234!</p>
             <p>User: Jairo13@hotmail.com / Password123!</p>
